@@ -1033,7 +1033,7 @@
       "note": "Modern wide's road (dap.js): metres a unit of an object's x and y in ObjectListSuAAR (not yet seen on a car: check 'dap raw objects' in the log against a car followed at a known distance)"
     }
   },
-  "requires": 
+  "requires": {
     "mgu-inputgate": "1.0.0",
     "cluster-render": "0.4.2"
   },
